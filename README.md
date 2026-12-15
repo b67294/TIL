@@ -5,6 +5,11 @@
 灵感来源于 Simon Willison 的 [simonw/til](https://github.com/simonw/til)。把零散的学习与实践留下来，方便未来的自己查找，也分享给碰到相似问题的人。
 
 <!-- TIL-INDEX:START -->
+## 2026-12-15
+
+- [IP与网卡](2026-12-15-IP与网卡.md)
+- [内网穿透](2026-12-15-内网穿透.md)
+
 ## 2026-12-14
 
 - [Uvicorn](2026-12-14-Uvicorn.md)
